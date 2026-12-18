@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "双模式生活主页",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "生活主页",
+    "陪伴角色",
+    "扭蛋",
+    "日程"
+  ],
+  "summary": "居家散步双模式主页，聊天日程扭蛋子应用",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "description": "居家散步双模式主页：聊天、日程、扭蛋、宠物绘画歌单等子应用入口。",
+  "entry": "client/dist/index.html",
+  "name": "双模式生活主页",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "dual-mode-home"
+}
